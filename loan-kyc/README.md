@@ -18,3 +18,20 @@ agent with tools, audit log, PII masking.
 ## Safety principle
 
 The model extracts. Plain Python verifies. A human decides.
+## How to run
+
+All commands run from the `loan-kyc/` folder.
+
+1. Create a virtual environment and install packages:
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+
+2. Create a `.env` file in `loan-kyc/` (never commit it):
+   GROQ_API_KEY=your_key_here
+
+3. Extract one slip:
+   python -m src.run_one data\Synthetic_data\salary_slips\slip_001.txt
+
+4. Run the eval on all 30 slips:
+   python -m eval.eval_extraction

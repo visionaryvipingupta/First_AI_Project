@@ -1,10 +1,11 @@
 import sys
-from extraction import extract_salary_slip
-from verify import route
+from src.extraction import extract_salary_slip
+from src.verify import route
 
 path = sys.argv[1]
 text = open(path, encoding="utf-8").read()
-
+print(path)
+print(text)
 r = extract_salary_slip(text)
 print("status:", r["status"], "| fix_attempts:", r["fix_attempts"],
       "| tokens:", r["prompt_tokens"], r["completion_tokens"])

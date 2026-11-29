@@ -1,0 +1,30 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Ishan Pillai
+Employee ID: SYN1027
+Employer: CedarWave Systems Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 51,000
+HRA: 25,500
+Special Allowance: 23,000
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 102,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 6,120
+Income Tax: 4,100
+Professional Tax: 200
+Total Deductions: 11,420
+
+Net Pay: INR 91,080
+
+Currency: INR
+
+DOCUMENT REVIEW NOTE:
+Please verify salary totals against individual components.

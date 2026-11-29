@@ -1,0 +1,31 @@
+              SALARY SLIP
+           NOVEMBER 2026
+
+Employer: BluePeak Technologies Pvt. Ltd.
+Employee Name: Aarav Mehta
+Employee ID: SYN1001
+Designation: Software Developer
+Department: Engineering
+Pay Period: November 2026
+
+EARNINGS
+--------------------------------
+Basic Salary             30,000
+House Rent Allowance     15,000
+Special Allowance        12,000
+Other Allowance           3,000
+--------------------------------
+Gross Salary             60,000
+
+DEDUCTIONS
+--------------------------------
+Provident Fund            3,600
+Income Tax                2,500
+Professional Tax            200
+--------------------------------
+Total Deductions          6,300
+
+Net Pay                  53,700
+
+Amount in words:
+Fifty Three Thousand Seven Hundred Rupees Only.

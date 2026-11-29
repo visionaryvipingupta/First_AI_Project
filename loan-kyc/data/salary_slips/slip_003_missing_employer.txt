@@ -1,0 +1,31 @@
+             SALARY STATEMENT
+             NOVEMBER 2026
+
+Employee: Kabir Malhotra
+Employee Code: SYN1003
+Designation: Operations Executive
+Department: Operations
+
+Employer Details: [NOT PROVIDED]
+
+SALARY COMPONENTS
+--------------------------------
+Basic Salary              24,000
+HRA                       12,000
+Special Allowance          9,000
+Other Allowance            3,000
+--------------------------------
+Total Earnings            48,000
+
+DEDUCTIONS
+--------------------------------
+PF                         2,880
+TDS                        1,500
+Professional Tax             200
+--------------------------------
+Total Deduction            4,580
+
+Net Salary                43,420
+
+Pay Period: November 2026
+Currency: INR

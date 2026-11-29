@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Rohan Gill
+Employee ID: SYN1017
+Employer: CedarWave Systems Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+कमाई का विवरण / Earnings
+--------------------------------------
+मूल वेतन / Basic Salary: 41,000
+मकान किराया भत्ता / HRA: 20,500
+विशेष भत्ता / Special Allowance: 18,000
+अन्य भत्ता / Other Allowance: 3,000
+--------------------------------------
+कुल वेतन / Gross Salary: 82,500
+
+कटौती / Deductions
+--------------------------------------
+PF Contribution: 4,920
+आयकर / Income Tax: 3,100
+Professional Tax: 200
+Total Deductions: 8,220
+
+हाथ में वेतन / Take Home: INR 74,280
+
+Currency: INR

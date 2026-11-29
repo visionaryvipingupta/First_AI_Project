@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Tara Menon
+Employee ID: SYN1012
+Employer Details: [NOT PROVIDED]
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 36,000
+HRA: 18,000
+Special Allowance: 15,500
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 72,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 4,320
+Income Tax: 2,600
+Professional Tax: 200
+Total Deductions: 7,120
+
+Net Pay: INR 65,380
+
+Currency: INR

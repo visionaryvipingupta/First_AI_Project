@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Arjun Sethi
+Employee ID: SYN1009
+Employer: AmberField Technologies Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+MONTHLY CREDIT
+--------------------------------------
+Basic Pay: 33,000
+House Rent: 16,500
+Extra Pay: 14,000
+Other Benefits: 3,000
+--------------------------------------
+Total Earnings: 66,500
+
+CUTTINGS / RECOVERIES
+--------------------------------------
+PF Contribution: 3,960
+Tax Deducted: 2,300
+Professional Tax: 200
+Total Deductions: 6,460
+
+TAKE HOME: INR 60,040
+
+Currency: INR

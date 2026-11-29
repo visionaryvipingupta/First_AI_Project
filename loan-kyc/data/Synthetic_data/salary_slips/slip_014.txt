@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Kiara Das
+Employee ID: SYN1014
+Employer Details: [NOT PROVIDED]
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 38,000
+HRA: 19,000
+Special Allowance: 16,500
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 76,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 4,560
+Income Tax: 2,800
+Professional Tax: 200
+Total Deductions: 7,560
+
+Net Pay: INR 68,940
+
+Currency: INR

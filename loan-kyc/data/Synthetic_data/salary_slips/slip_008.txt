@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Meera Bansal
+Employee ID: SYN1008
+Employer: NovaBridge Solutions Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+MONTHLY CREDIT
+--------------------------------------
+Basic Pay: 32,000
+House Rent: 16,000
+Extra Pay: 13,500
+Other Benefits: 3,000
+--------------------------------------
+Total Earnings: 64,500
+
+CUTTINGS / RECOVERIES
+--------------------------------------
+PF Contribution: 3,840
+Tax Deducted: 2,200
+Professional Tax: 200
+Total Deductions: 6,240
+
+TAKE HOME: INR 58,260
+
+Currency: INR

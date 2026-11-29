@@ -1,0 +1,30 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Avni Desai
+Employee ID: NOT PROVIDED
+Employer: NovaBridge Solutions Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 52,000
+HRA: 26,000
+Special Allowance: 23,500
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 104,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 6,240
+Income Tax: 4,200
+Professional Tax: 200
+Total Deductions: 10,640
+
+Net Pay: INR 93,860
+
+Currency: INR
+
+DOCUMENT REVIEW NOTE:
+Please verify salary totals against individual components.

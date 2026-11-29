@@ -1,0 +1,29 @@
+          PAY DETAILS
+          NOV 2026
+
+Company: NorthStar Digital Solutions
+Staff: Riya Kapoor
+Staff Code: SYN1002
+Role: Data Analyst
+
+MONTHLY CREDIT DETAILS
+--------------------------------
+Basic Pay                 35,000
+HRA                       17,500
+Extra Pay                 16,000
+Other Benefits             4,000
+--------------------------------
+Total Earnings            72,500
+
+CUTTINGS / RECOVERIES
+--------------------------------
+PF Contribution            4,200
+Tax Deducted               3,200
+PT                           200
+--------------------------------
+Total Cuttings             7,600
+
+TAKE HOME:                64,900
+
+Payment Month: November 2026
+Currency: INR

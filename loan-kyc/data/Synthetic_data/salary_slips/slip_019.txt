@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Yash Arora
+Employee ID: SYN1019
+Employer: AmberField Technologies Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+कमाई का विवरण / Earnings
+--------------------------------------
+मूल वेतन / Basic Salary: 43,000
+मकान किराया भत्ता / HRA: 21,500
+विशेष भत्ता / Special Allowance: 19,000
+अन्य भत्ता / Other Allowance: 3,000
+--------------------------------------
+कुल वेतन / Gross Salary: 86,500
+
+कटौती / Deductions
+--------------------------------------
+PF Contribution: 5,160
+आयकर / Income Tax: 3,300
+Professional Tax: 200
+Total Deductions: 8,660
+
+हाथ में वेतन / Take Home: INR 77,840
+
+Currency: INR

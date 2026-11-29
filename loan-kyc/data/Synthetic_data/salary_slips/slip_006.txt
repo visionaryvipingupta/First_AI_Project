@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Ishita Sharma
+Employee ID: SYN1006
+Employer: BrightPath Consulting Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+MONTHLY CREDIT
+--------------------------------------
+Basic Pay: 30,000
+House Rent: 15,000
+Extra Pay: 12,500
+Other Benefits: 3,000
+--------------------------------------
+Total Earnings: 60,500
+
+CUTTINGS / RECOVERIES
+--------------------------------------
+PF Contribution: 3,600
+Tax Deducted: 2,000
+Professional Tax: 200
+Total Deductions: 5,800
+
+TAKE HOME: INR 54,700
+
+Currency: INR

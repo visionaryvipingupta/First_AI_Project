@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Neil Chawla
+Employee ID: SYN1015
+Employer Details: [NOT PROVIDED]
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 39,000
+HRA: 19,500
+Special Allowance: 17,000
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 78,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 4,680
+Income Tax: 2,900
+Professional Tax: 200
+Total Deductions: 7,780
+
+Net Pay: INR 70,720
+
+Currency: INR

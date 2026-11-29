@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Aarav Mehta
+Employee ID: SYN1001
+Employer: BluePeak Technologies Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 25,000
+HRA: 12,500
+Special Allowance: 10,000
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 50,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 3,000
+Income Tax: 1,500
+Professional Tax: 200
+Total Deductions: 4,700
+
+Net Pay: INR 45,800
+
+Currency: INR

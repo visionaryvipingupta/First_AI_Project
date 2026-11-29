@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Naina Joshi
+Employee ID: SYN1010
+Employer: VertexBloom Services Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+MONTHLY CREDIT
+--------------------------------------
+Basic Pay: 34,000
+House Rent: 17,000
+Extra Pay: 14,500
+Other Benefits: 3,000
+--------------------------------------
+Total Earnings: 68,500
+
+CUTTINGS / RECOVERIES
+--------------------------------------
+PF Contribution: 4,080
+Tax Deducted: 2,400
+Professional Tax: 200
+Total Deductions: 6,680
+
+TAKE HOME: INR 61,820
+
+Currency: INR

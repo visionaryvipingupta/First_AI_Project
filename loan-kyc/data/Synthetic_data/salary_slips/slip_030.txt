@@ -1,0 +1,31 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Navya Rao
+Employee ID: SYN1030
+Employer: VertexBloom Services Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 54,000
+HRA: 27,000
+Special Allowance: 24,500
+Other Allowance: 3,000
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 108,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 6,480
+Income Tax: 4,400
+Professional Tax: 200
+Total Deductions: 11,080
+
+Net Pay: INR 97,420
+
+Currency: INR
+
+DOCUMENT REVIEW NOTE:
+Please verify salary totals against individual components.

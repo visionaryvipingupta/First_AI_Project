@@ -1,0 +1,30 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Dhruv Oberoi
+Employee ID: SYN1029
+Employer: AmberField Technologies Pvt. Ltd.
+Pay Period: NOT PROVIDED
+
+EARNINGS
+--------------------------------------
+Basic Salary: 53,000
+HRA: 26,500
+Special Allowance: 24,000
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 106,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 6,360
+Income Tax: 4,300
+Professional Tax: 200
+Total Deductions: 10,860
+
+Net Pay: INR 95,640
+
+Currency: INR
+
+DOCUMENT REVIEW NOTE:
+Please verify salary totals against individual components.

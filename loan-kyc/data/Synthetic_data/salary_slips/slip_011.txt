@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Reyansh Gupta
+Employee ID: SYN1011
+Employer Details: [NOT PROVIDED]
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 35,000
+HRA: 17,500
+Special Allowance: 15,000
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 70,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 4,200
+Income Tax: 2,500
+Professional Tax: 200
+Total Deductions: 6,900
+
+Net Pay: INR 63,600
+
+Currency: INR

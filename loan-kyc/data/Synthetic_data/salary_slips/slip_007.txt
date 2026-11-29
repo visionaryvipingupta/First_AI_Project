@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Vivaan Khanna
+Employee ID: SYN1007
+Employer: CedarWave Systems Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+MONTHLY CREDIT
+--------------------------------------
+Basic Pay: 31,000
+House Rent: 15,500
+Extra Pay: 13,000
+Other Benefits: 3,000
+--------------------------------------
+Total Earnings: 62,500
+
+CUTTINGS / RECOVERIES
+--------------------------------------
+PF Contribution: 3,720
+Tax Deducted: 2,100
+Professional Tax: 200
+Total Deductions: 6,020
+
+TAKE HOME: INR 56,480
+
+Currency: INR

@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Myra Shah
+Employee ID: SYN1018
+Employer: NovaBridge Solutions Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+कमाई का विवरण / Earnings
+--------------------------------------
+मूल वेतन / Basic Salary: 42,000
+मकान किराया भत्ता / HRA: 21,000
+विशेष भत्ता / Special Allowance: 18,500
+अन्य भत्ता / Other Allowance: 3,000
+--------------------------------------
+कुल वेतन / Gross Salary: 84,500
+
+कटौती / Deductions
+--------------------------------------
+PF Contribution: 5,040
+आयकर / Income Tax: 3,200
+Professional Tax: 200
+Total Deductions: 8,440
+
+हाथ में वेतन / Take Home: INR 76,060
+
+Currency: INR

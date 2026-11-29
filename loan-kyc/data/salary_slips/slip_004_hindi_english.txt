@@ -1,0 +1,37 @@
+          वेतन पर्ची / SALARY SLIP
+             November 2026
+
+कंपनी का नाम / Company:
+SilverFern Business Services Pvt. Ltd.
+
+कर्मचारी का नाम / Employee Name:
+Ananya Verma
+
+कर्मचारी आईडी / Employee ID:
+SYN1004
+
+पद / Designation:
+Business Analyst
+
+कमाई का विवरण / Earnings
+--------------------------------
+मूल वेतन / Basic Salary       40,000
+मकान किराया भत्ता / HRA       20,000
+विशेष भत्ता / Special Allow.  17,000
+अन्य भत्ता / Other Allow.      4,500
+--------------------------------
+कुल वेतन / Gross Salary       81,500
+
+कटौती / Deductions
+--------------------------------
+PF Contribution                4,800
+आयकर / Income Tax              4,500
+Professional Tax                 200
+--------------------------------
+कुल कटौती / Total Deduction    9,500
+
+हाथ में वेतन / Take Home:
+₹72,000
+
+भुगतान माह / Pay Month:
+November 2026

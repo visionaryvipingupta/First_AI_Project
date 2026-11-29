@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Devansh Rao
+Employee ID: SYN1005
+Employer: MapleStone Infotech Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 29,000
+HRA: 14,500
+Special Allowance: 12,000
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 58,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 3,480
+Income Tax: 1,900
+Professional Tax: 200
+Total Deductions: 5,580
+
+Net Pay: INR 52,920
+
+Currency: INR

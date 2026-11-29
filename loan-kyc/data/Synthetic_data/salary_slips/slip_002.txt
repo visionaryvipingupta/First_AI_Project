@@ -1,0 +1,27 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Riya Kapoor
+Employee ID: SYN1002
+Employer: NorthStar Digital Solutions
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 26,000
+HRA: 13,000
+Special Allowance: 10,500
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 52,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 3,120
+Income Tax: 1,600
+Professional Tax: 200
+Total Deductions: 4,920
+
+Net Pay: INR 47,580
+
+Currency: INR

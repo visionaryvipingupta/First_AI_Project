@@ -1,0 +1,30 @@
+======================================
+             SALARY SLIP
+======================================
+Employee Name: Zoya Malik
+Employee ID: SYN1026
+Employer: BrightPath Consulting Pvt. Ltd.
+Pay Period: NOVEMBER 2026
+
+EARNINGS
+--------------------------------------
+Basic Salary: 50,000
+HRA: 25,000
+Special Allowance: 22,500
+Other Allowance: 3,000
+--------------------------------------
+Gross Salary: 105,500
+
+DEDUCTIONS
+--------------------------------------
+Provident Fund: 6,000
+Income Tax: 4,000
+Professional Tax: 200
+Total Deductions: 10,200
+
+Net Pay: INR 90,300
+
+Currency: INR
+
+DOCUMENT REVIEW NOTE:
+Please verify salary totals against individual components.

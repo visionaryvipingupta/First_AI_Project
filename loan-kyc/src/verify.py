@@ -1,5 +1,7 @@
-from src.schemas import SalarySlip
-import re
+from class_library.schemas import SalarySlip
+import re #regex class
+
+PAN_RE = re.compile(r"[A-Z]{5}[0-9]{4}[A-Z]")
 def norm(s: str) -> str:
     return " ".join(s.split())
 
@@ -24,6 +26,7 @@ def evidence_found(evidence, source_text) -> bool:
 
 CONFIDENCE_THRESHOLD = 0.8
 
+####################Verify the salary slip scehma###############################
 def check_field(name, field, source_text) -> list[str]:
     if field.value is None:
         return [f"{name}: missing"]
@@ -59,9 +62,33 @@ def verify(slip, source_text) -> list[str]:
 def route(slip, source_text) -> dict:
     reasons = verify(slip, source_text)
     return {"route": "manual_review" if reasons else "auto", "reasons": reasons}
+#############################End Verification###################################
+
+####################Verify the Pancard scehma###################################
+def check_pan_format(pan_value) -> list[str]:
+    if pan_value is None:
+        return []   # missing already reported by check_field
+    if not PAN_RE.fullmatch(pan_value):
+        return ["pan_number: invalid format"]
+    return []
+
+def verify_pan(card, source_text) -> list[str]:
+    reasons = []
+    for name in type(card).model_fields:
+        field = getattr(card, name)
+        reasons += check_field(name, field, source_text)
+    reasons += check_pan_format(card.pan_number.value)
+    reasons += detect_injection(source_text)
+    return reasons
+
+def route_pan(card, source_text) -> dict:
+    reasons = verify_pan(card, source_text)
+    return {"route": "manual_review" if reasons else "auto", "reasons": reasons}
+#############################End Verification###################################
+
 
 if __name__ == "__main__":
-    from schemas import Extracted
+    from class_library.schemas import Extracted
     doc2 = "Gross Salary             60,000"
     print(check_field("gross", Extracted[int](value=60000, confidence=1.0, evidence="Gross Salary 60,000"), doc2))
     print(check_field("gross", Extracted[int](value=None, confidence=0, evidence=None), doc2))

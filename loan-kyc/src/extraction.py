@@ -1,5 +1,5 @@
 from src.llm_core import run_with_retry
-from src.schemas import SalarySlip
+from class_library.schemas import SalarySlip
 
 SYSTEM_PROMPT = """You extract fields from an Indian salary slip.
 Return ONLY a JSON object with exactly these keys:

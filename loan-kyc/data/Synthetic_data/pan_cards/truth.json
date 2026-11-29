@@ -1,0 +1,278 @@
+{
+    "dataset": "Synthetic PAN Card Dataset",
+    "version": "1.0",
+    "synthetic_data": true,
+    "total_records": 30,
+    "records": [
+        {
+            "file": "pan_001_clean.txt",
+            "type": "clean",
+            "name": "AARAV MEHTA",
+            "father_name": "RAMESH MEHTA",
+            "date_of_birth": "1971-02-14",
+            "pan_number": "TGDCT5500H",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_002_clean.txt",
+            "type": "clean",
+            "name": "RIYA KAPOOR",
+            "father_name": "VINOD KAPOOR",
+            "date_of_birth": "1997-01-02",
+            "pan_number": "AFQOF5808W",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_003_clean.txt",
+            "type": "clean",
+            "name": "KABIR MALHOTRA",
+            "father_name": "RAVI MALHOTRA",
+            "date_of_birth": "1985-04-06",
+            "pan_number": "HFTCJ3320O",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_004_clean.txt",
+            "type": "clean",
+            "name": "ANANYA VERMA",
+            "father_name": "MUKESH VERMA",
+            "date_of_birth": "1975-08-08",
+            "pan_number": "ZJOVQ8570H",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_005_clean.txt",
+            "type": "clean",
+            "name": "DEVANSH RAO",
+            "father_name": "ANIL RAO",
+            "date_of_birth": "1973-07-31",
+            "pan_number": "WWJLV1367V",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_006_messy_labels.txt",
+            "type": "messy_labels",
+            "name": "ISHITA SHARMA",
+            "father_name": "SURESH SHARMA",
+            "date_of_birth": "1997-04-29",
+            "pan_number": "QNGMH9623Y",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_007_messy_labels.txt",
+            "type": "messy_labels",
+            "name": "VIVAAN KHANNA",
+            "father_name": "AMIT KHANNA",
+            "date_of_birth": "1980-04-10",
+            "pan_number": "VUKBX5724U",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_008_messy_labels.txt",
+            "type": "messy_labels",
+            "name": "MEERA BANSAL",
+            "father_name": "AJAY BANSAL",
+            "date_of_birth": "1976-05-29",
+            "pan_number": "GGOGP8329Q",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_009_messy_labels.txt",
+            "type": "messy_labels",
+            "name": "ARJUN SETHI",
+            "father_name": "PRADEEP SETHI",
+            "date_of_birth": "1974-01-29",
+            "pan_number": "TWDER5354I",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_010_messy_labels.txt",
+            "type": "messy_labels",
+            "name": "NAINA JOSHI",
+            "father_name": "MUKESH JOSHI",
+            "date_of_birth": "1970-07-08",
+            "pan_number": "RCXTT3210X",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_011_missing_father_name.txt",
+            "type": "missing_father_name",
+            "name": "REYANSH GUPTA",
+            "father_name": null,
+            "date_of_birth": "1992-06-15",
+            "pan_number": "TNCQV5131Y",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_012_missing_father_name.txt",
+            "type": "missing_father_name",
+            "name": "TARA MENON",
+            "father_name": null,
+            "date_of_birth": "1970-01-10",
+            "pan_number": "PMCJZ8225C",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_013_missing_father_name.txt",
+            "type": "missing_father_name",
+            "name": "ADITYA NAIR",
+            "father_name": null,
+            "date_of_birth": "2002-10-31",
+            "pan_number": "MBTTD4528N",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_014_missing_father_name.txt",
+            "type": "missing_father_name",
+            "name": "KIARA DAS",
+            "father_name": null,
+            "date_of_birth": "1994-03-11",
+            "pan_number": "TRSKR3842C",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_015_missing_father_name.txt",
+            "type": "missing_father_name",
+            "name": "NEIL CHAWLA",
+            "father_name": null,
+            "date_of_birth": "1970-12-11",
+            "pan_number": "PFFBQ2980H",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_016_missing_dob.txt",
+            "type": "missing_dob",
+            "name": "SANA IYER",
+            "father_name": "DEEPAK IYER",
+            "date_of_birth": null,
+            "pan_number": "MOSWO2440V",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_017_missing_dob.txt",
+            "type": "missing_dob",
+            "name": "ROHAN GILL",
+            "father_name": "RAVI GILL",
+            "date_of_birth": null,
+            "pan_number": "LMSRZ0438H",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_018_missing_dob.txt",
+            "type": "missing_dob",
+            "name": "MYRA SHAH",
+            "father_name": "MANOJ SHAH",
+            "date_of_birth": null,
+            "pan_number": "NDEMW0880U",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_019_missing_dob.txt",
+            "type": "missing_dob",
+            "name": "YASH ARORA",
+            "father_name": "MUKESH ARORA",
+            "date_of_birth": null,
+            "pan_number": "ZYWEM2403M",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_020_missing_dob.txt",
+            "type": "missing_dob",
+            "name": "DIYA REDDY",
+            "father_name": "DEEPAK REDDY",
+            "date_of_birth": null,
+            "pan_number": "HSSUR4120X",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_021_invalid_pan_format.txt",
+            "type": "invalid_pan_format",
+            "name": "KUNAL BOSE",
+            "father_name": "MUKESH BOSE",
+            "date_of_birth": "1972-09-25",
+            "pan_number": "BWKY55006S",
+            "pan_format_valid": false
+        },
+        {
+            "file": "pan_022_invalid_pan_format.txt",
+            "type": "invalid_pan_format",
+            "name": "ADITI SINHA",
+            "father_name": "VINOD SINHA",
+            "date_of_birth": "1984-03-11",
+            "pan_number": "AQOC55130H",
+            "pan_format_valid": false
+        },
+        {
+            "file": "pan_023_invalid_pan_format.txt",
+            "type": "invalid_pan_format",
+            "name": "PARTH JAIN",
+            "father_name": "PRAVEEN JAIN",
+            "date_of_birth": "1982-10-14",
+            "pan_number": "CWGX71223V",
+            "pan_format_valid": false
+        },
+        {
+            "file": "pan_024_invalid_pan_format.txt",
+            "type": "invalid_pan_format",
+            "name": "SIMRAN KAUR",
+            "father_name": "DEEPAK KAUR",
+            "date_of_birth": "1992-09-02",
+            "pan_number": "ELSO19610L",
+            "pan_format_valid": false
+        },
+        {
+            "file": "pan_025_invalid_pan_format.txt",
+            "type": "invalid_pan_format",
+            "name": "AHAAN ROY",
+            "father_name": "ARVIND ROY",
+            "date_of_birth": "1994-10-14",
+            "pan_number": "JOWZ79217F",
+            "pan_format_valid": false
+        },
+        {
+            "file": "pan_026_hindi_english.txt",
+            "type": "hindi_english",
+            "name": "ZOYA MALIK",
+            "father_name": "RAVI MALIK",
+            "date_of_birth": "1971-02-11",
+            "pan_number": "EYUKR7217M",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_027_hindi_english.txt",
+            "type": "hindi_english",
+            "name": "ISHAN PILLAI",
+            "father_name": "AMIT PILLAI",
+            "date_of_birth": "1991-02-11",
+            "pan_number": "FVLHU2013C",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_028_hindi_english.txt",
+            "type": "hindi_english",
+            "name": "AVNI DESAI",
+            "father_name": "DEEPAK DESAI",
+            "date_of_birth": "1985-10-02",
+            "pan_number": "QKZNY1919I",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_029_hindi_english.txt",
+            "type": "hindi_english",
+            "name": "DHRUV OBEROI",
+            "father_name": "AMIT OBEROI",
+            "date_of_birth": "1974-11-12",
+            "pan_number": "PIULZ1810N",
+            "pan_format_valid": true
+        },
+        {
+            "file": "pan_030_hindi_english.txt",
+            "type": "hindi_english",
+            "name": "NAVYA AGARWAL",
+            "father_name": "RAJESH AGARWAL",
+            "date_of_birth": "1993-04-28",
+            "pan_number": "YNSTR3063K",
+            "pan_format_valid": true
+        }
+    ]
+}

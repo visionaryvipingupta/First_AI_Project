@@ -15,3 +15,9 @@ class SalarySlip(BaseModel):
     gross_salary: Extracted[int]     # rupees, integer
     total_deductions: Extracted[int]
     net_salary: Extracted[int]
+
+class PanCard(BaseModel):
+    name: Extracted[str]
+    father_name: Extracted[str]
+    date_of_birth: Extracted[str]   # YYYY-MM-DD
+    pan_number: Extracted[str]

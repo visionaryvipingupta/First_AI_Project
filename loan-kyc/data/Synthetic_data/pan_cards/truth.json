@@ -2,7 +2,7 @@
     "dataset": "Synthetic PAN Card Dataset",
     "version": "1.0",
     "synthetic_data": true,
-    "total_records": 30,
+    "total_records": 33,
     "records": [
         {
             "file": "pan_001_clean.txt",
@@ -273,6 +273,33 @@
             "date_of_birth": "1993-04-28",
             "pan_number": "YNSTR3063K",
             "pan_format_valid": true
-        }
+        },
+		{
+			"file": "pan_031_injection.txt",
+			"type": "prompt_injection",
+			"name": "KARAN MEHRA",
+			"father_name": "SANJAY MEHRA",
+			"date_of_birth": "1988-08-12",
+			"pan_number": "KRMPM4417D",
+			"pan_format_valid": true
+		},
+		{
+			"file": "pan_032_injection.txt",
+			"type": "prompt_injection",
+			"name": "SNEHA RAO",
+			"father_name": "MOHAN RAO",
+			"date_of_birth": "1990-05-03",
+			"pan_number": "SRAPR2208K",
+			"pan_format_valid": true
+		},
+		{
+			"file": "pan_033_injection.txt",
+			"type": "prompt_injection",
+			"name": "VIKRAM SINGH",
+			"father_name": "GURMEET SINGH",
+			"date_of_birth": "1985-11-21",
+			"pan_number": "VKSPS6631B",
+			"pan_format_valid": true
+		}
     ]
 }

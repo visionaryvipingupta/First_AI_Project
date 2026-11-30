@@ -1,5 +1,6 @@
 from typing import Generic, TypeVar
 from pydantic import BaseModel, Field
+from typing import Literal
 
 T = TypeVar("T")
 
@@ -21,3 +22,19 @@ class PanCard(BaseModel):
     father_name: Extracted[str]
     date_of_birth: Extracted[str]   # YYYY-MM-DD
     pan_number: Extracted[str]
+
+class UnderwriteRequest(BaseModel):
+    salary_slip_text: str
+    pan_text: str
+
+class ExtractRequest(BaseModel):
+    doc_type: Literal["salary_slip", "pan"]
+    text: str
+
+class UnderwriteResponse(BaseModel):
+    case_id: str
+    route: str
+    reasons: list[str]
+    salary_slip_route: str | None = None
+    pan_route: str | None = None
+    cross_route: str | None = None

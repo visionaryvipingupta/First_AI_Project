@@ -35,3 +35,7 @@ All commands run from the `loan-kyc/` folder.
 
 4. Run the eval on all 30 slips:
    python -m eval.eval_extraction
+
+5. Run the API:
+   python -m uvicorn api.api:app --reload
+   Open http://127.0.0.1:8000/docs

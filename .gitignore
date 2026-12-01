@@ -5,6 +5,7 @@ __pycache__/
 *.pyc
 .chroma/
 chroma_data/
+fetch_file_path.py
 
 # Environment variables
 .env

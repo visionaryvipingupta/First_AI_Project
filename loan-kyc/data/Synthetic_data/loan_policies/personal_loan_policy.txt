@@ -1,0 +1,290 @@
+PERSONAL LOAN CREDIT POLICY
+Fintech / NBFC - Moderate Risk Underwriting Framework
+
+Document Version: 2.1
+Effective Date: 01/01/2026
+Product Type: Unsecured Personal Loan
+Customer Segments: Salaried and Self-Employed
+Risk Appetite: Moderate
+Policy Owner: Credit & Risk Department
+Approving Authority: Board / Authorized Credit Committee
+Document Classification: Internal - Confidential (synthetic, for demo only)
+
+1. Purpose and Scope
+
+1.1 Objective
+The objective of this policy is to establish a standardized credit underwriting framework for offering unsecured personal loans to salaried and self-employed individuals.
+
+1.2 Policy Aims
+- Establish minimum eligibility criteria for applicants.
+- Evaluate repayment capacity and financial stability.
+- Define credit bureau score and risk-based pricing parameters.
+- Maintain controlled portfolio risk through FOIR and exposure limits.
+- Establish clear manual-review and exception-approval procedures.
+- Ensure responsible lending and regulatory compliance.
+
+1.3 Sourcing Channels Covered
+This policy applies to all loan applications sourced through the Company's digital lending platform, website and mobile application, direct sourcing channels, Lending Service Providers (LSPs), and approved DSAs and business partners.
+The regulated NBFC remains responsible for credit decisions, underwriting standards, loan disbursement, and regulatory compliance, irrespective of the sourcing channel.
+
+2. Eligibility
+
+Applicants must satisfy the minimum eligibility criteria applicable to their employment category.
+
+2.1 Age
+Salaried: minimum age is 21 years, maximum age at application is 58 years, and maximum age at loan maturity is 60 years.
+Self-Employed: minimum age is 23 years, maximum age at application is 60 years, and maximum age at loan maturity is 65 years.
+Age-related deviations may be considered only through the approved exception matrix in Section 8.
+
+2.2 Minimum Net Monthly Income
+Salaried: minimum net monthly salary is Rs 20,000. Income is assessed on net salary and income stability is judged from regular salary credits.
+Self-Employed: minimum average monthly income is Rs 30,000. Income is assessed on average verified monthly business income and stability is judged from business cash flows and profitability.
+
+2.2.1 Salaried Applicants
+- Salary should be credited regularly into a verifiable bank account.
+- Variable components such as incentives and bonuses shall be considered conservatively.
+- Income must be supported by salary slips and bank statements.
+
+2.2.2 Self-Employed Applicants
+- Business must demonstrate consistent operational cash flows.
+- Income shall be assessed using bank statements, ITRs, financial statements, and other acceptable business records.
+- Business turnover shall not be treated as personal income.
+- Business expenses, existing obligations, and applicable taxes shall be considered when determining eligible income.
+
+2.3 Employment / Business Duration
+Salaried: minimum total experience is 1 year and minimum current employer vintage is 6 months. Employer verification is required.
+Self-Employed: minimum total experience is 2 years and minimum current business vintage is 2 years. Business existence and financial verification are required.
+Applicants with frequent job changes, inconsistent business activity, or irregular income patterns shall be referred for manual review.
+
+3. Loan Amount and Tenure
+
+3.1 Loan Limits and Tenure
+Loan amount and tenure shall be determined based on repayment capacity, income stability, credit profile, and internal risk assessment.
+- Minimum loan amount: Rs 25,000.
+- Maximum loan amount: Rs 5,00,000.
+- Minimum tenure: 6 months.
+- Maximum tenure: 60 months.
+- Repayment frequency: Monthly EMI.
+- Loan type: Unsecured.
+- Disbursement: only to a verified borrower bank account.
+
+3.2 Sanctioned Amount Rule
+The final sanctioned amount shall be the lowest of:
+- Product-level maximum loan limit.
+- Income-based eligibility.
+- FOIR-based eligibility.
+- Internal customer exposure limit.
+- Applicable credit risk assessment limit.
+
+3.3 Self-Employed Scrutiny
+For self-employed applicants, additional scrutiny shall be applied to business cash flows and income consistency.
+
+4. Credit Score and Interest Bands
+
+Credit bureau scores shall be a key parameter for assessing creditworthiness.
+
+4.1 Pricing Matrix (Indicative)
+- Bureau score 750 and above: Low Risk, indicative annual interest rate 12% to 16%.
+- Bureau score 700 to 749: Moderate Risk, indicative annual interest rate 16% to 20%.
+- Bureau score 650 to 699: Higher Risk, indicative annual interest rate 20% to 24%.
+- Bureau score below 650: Restricted / Manual Review, pricing is case-specific.
+
+4.2 Additional Underwriting Conditions
+- Credit score shall not be the sole approval parameter.
+- Repayment history and existing outstanding obligations must be assessed.
+- Applicants with active serious delinquencies may be declined.
+- Settled, written-off, or suit-filed accounts shall require enhanced assessment.
+- Multiple recent credit enquiries may trigger manual review.
+- Applicants with no bureau history may be assessed using alternative income and banking parameters, subject to approval.
+- Final pricing shall depend on the overall risk profile and the lender's approved pricing methodology.
+
+4.3 Disclosure (APR and KFS)
+The Annual Percentage Rate (APR), including applicable charges, shall be disclosed to borrowers through the prescribed Key Facts Statement (KFS).
+
+5. FOIR (Maximum)
+
+5.1 FOIR Formula
+FOIR shall be used to assess the applicant's overall repayment capacity.
+FOIR = (Existing Monthly Financial Obligations + Proposed Loan EMI) / Eligible Net Monthly Income x 100
+
+5.2 Maximum FOIR Matrix
+- Monthly eligible income Rs 20,000 to Rs 30,000: maximum FOIR is 40%.
+- Monthly eligible income Rs 30,001 to Rs 50,000: maximum FOIR is 45%.
+- Monthly eligible income Rs 50,001 to Rs 75,000: maximum FOIR is 50%.
+- Monthly eligible income above Rs 75,000: maximum FOIR is 55%.
+
+5.3 FOIR Assessment Guidelines
+- All active loan EMIs shall be considered.
+- Credit card obligations shall be considered as per the approved internal calculation methodology.
+- Existing consumer durable, personal, vehicle, and other loan obligations must be included.
+- For self-employed applicants, income shall be based on verified sustainable earnings rather than gross turnover.
+- Unverified income shall not be considered for FOIR calculation.
+- Applications exceeding the prescribed FOIR shall be declined or referred for an authorized exception.
+
+6. Required Documents
+
+Documentation requirements vary depending on the applicant's employment category.
+
+6.1 Common Documents
+- PAN Card.
+- Aadhaar Card or other officially valid document.
+- Address proof, wherever required.
+- Recent photograph, wherever required.
+- Bank account details.
+- Credit bureau consent and authorization.
+- Completed loan application.
+
+6.2 Salaried Applicants
+Income documents:
+- Latest 3 months' salary slips.
+- Latest 6 months' bank statements.
+- Form 16, wherever required.
+- Employment ID or employer verification.
+- Additional income proof, if applicable.
+Employment verification:
+- Employer name and business details.
+- Current employment status.
+- Salary credit verification.
+- Employment duration.
+
+6.3 Self-Employed Applicants
+Income documents:
+- Latest 6 to 12 months' bank statements.
+- Latest 2 years' ITRs, wherever applicable.
+- Computation of income.
+- Financial statements, wherever available.
+- GST returns, wherever applicable.
+- Business registration proof.
+Business verification:
+- Business existence verification.
+- Nature of business.
+- Business vintage.
+- Business banking activity.
+- Turnover and profitability assessment.
+- Promoter or proprietor income assessment.
+
+6.4 Verification of Documents
+All documents shall be verified through approved systems and processes. Additional documents may be requested based on risk assessment.
+
+7. Manual-Review Triggers
+
+Applications meeting any of the following conditions shall be routed for manual underwriting.
+
+7.1 Credit-Related Triggers
+- Credit score below 700.
+- Recent overdue or delinquency history.
+- Settled or written-off loan accounts.
+- Multiple recent credit enquiries.
+- Recent EMI or cheque bounce instances.
+- High existing unsecured loan exposure.
+
+7.2 Income-Related Triggers
+- Irregular salary credits.
+- Significant variation in monthly income.
+- Unexplained banking transactions.
+- Income mismatch between declared and verified records.
+- Heavy dependency on variable incentives.
+- Irregular business cash flows.
+- Significant reduction in business profitability.
+
+7.3 Employment / Business-Related Triggers
+- Recent job change.
+- Frequent employer changes.
+- Employment with an unverified organization.
+- Business vintage below prescribed norms.
+- Unverified business existence.
+- High dependency on a single customer or business contract.
+
+7.4 Fraud and Verification Triggers
+- Identity mismatch.
+- Suspicious bank statements.
+- Duplicate loan applications.
+- Address or employment verification failure.
+- Inconsistent applicant information.
+- Suspected document manipulation.
+
+7.5 Manual Review Outcomes
+Manual review shall result in one of the following decisions: Approve; Approve with revised loan amount or tenure; Approve with authorized exception; Hold for additional documentation; Reject.
+Manual review shall not automatically qualify an applicant for loan approval.
+
+8. Exceptions (Override Rules)
+
+This section governs all deviations from standard credit policy. Exceptions may be considered based on the applicant's overall financial strength, repayment capacity, credit history, and business justification.
+
+8.1 Permissible Exceptions
+The following parameters may be considered for exception approval:
+- Minimum age: subject to approved limits.
+- Minimum income: case-specific.
+- Employment duration: case-specific.
+- Business vintage: case-specific.
+- Credit score: subject to risk assessment.
+- FOIR: subject to authorized approval.
+- Loan amount: within approved product exposure limits.
+- Loan tenure: within approved product limits.
+- Additional documentation: subject to compliance requirements.
+
+8.2 Non-Overridable Conditions
+The following conditions cannot be overridden:
+- Mandatory regulatory and statutory requirements.
+- Mandatory KYC and identity verification.
+- Confirmed identity fraud or document forgery.
+- Applicable sanctions and legally prohibited lending restrictions.
+- Mandatory regulatory restrictions on lending.
+- Required borrower consent and disclosures.
+- Mandatory credit bureau and reporting requirements.
+- Any other restriction expressly designated as non-overridable by the Board or applicable regulation.
+
+8.3 Exception Approval Matrix
+- Minor deviation: approved by Credit Manager.
+- Moderate deviation: approved by Senior Credit Manager.
+- High-risk deviation: approved by Head of Credit / Risk Head.
+- Material policy deviation: approved by Authorized Credit Committee.
+
+8.4 Exception Documentation
+Every exception must be supported by:
+- Nature of policy deviation.
+- Reason for deviation.
+- Business justification.
+- Applicant's repayment capacity.
+- Credit risk assessment.
+- Supporting documents.
+- Approving authority and approval date.
+- Recorded approval before disbursement.
+
+8.5 Override Hierarchy
+In case of any conflict between policy provisions, the following hierarchy shall apply, from highest to lowest priority:
+- Applicable laws and regulatory requirements.
+- Non-overridable conditions.
+- Specific provisions under approved exception policies (Sections 8.6 and 8.7).
+- Standard eligibility and underwriting criteria.
+No exception shall be considered an automatic approval or create an automatic precedent for future applications.
+
+8.6 Specific Exception: Government and PSU Employees
+Notwithstanding Section 2.3 and Section 5.2, an applicant employed with the Central Government, a State Government, or a Public Sector Undertaking (PSU) with a confirmed appointment may be considered with a minimum current employer vintage of 3 months instead of 6 months, and a maximum FOIR of 55% irrespective of the income band in Section 5.2.
+The minimum net monthly income of Rs 20,000 in Section 2.2 and all Non-Overridable Conditions in Section 8.2 continue to apply.
+This exception is a Moderate deviation and requires approval from the Senior Credit Manager.
+
+8.7 Specific Exception: Existing Customers with Clean Repayment
+Notwithstanding Section 7.1, an existing customer who has fully repaid a previous personal loan with this lender without any delay of more than 5 days may be treated as eligible for standard processing with a bureau score of 680 or above, instead of the 700 threshold in Section 7.1.
+Applicants with a bureau score below 680, or with any item under Section 7.4 (Fraud and Verification Triggers), remain subject to manual review.
+This exception is a Minor deviation and requires approval from the Credit Manager.
+
+9. Policy Governance and Monitoring
+
+9.1 Responsibility
+The Credit and Risk Department shall be responsible for implementing, monitoring, and periodically reviewing this policy.
+
+9.2 Monitored Portfolio Parameters
+- Approval and rejection rates.
+- Portfolio delinquency.
+- First EMI default (FEMI).
+- 30+ and 90+ days past due (DPD).
+- Vintage delinquency.
+- Net credit loss.
+- Customer segment-wise performance.
+- Bureau score-wise performance.
+- Salaried versus self-employed portfolio performance.
+- Exception approval and performance trends.
+
+9.3 Review Cycle
+The policy shall be reviewed periodically based on portfolio performance, risk appetite, and regulatory changes.

@@ -4,3 +4,4 @@ python-dotenv==1.2.3
 uvicorn==0.55.0
 fastapi==0.165.0
 pytest==9.2.0
+chromadb==1.5.9

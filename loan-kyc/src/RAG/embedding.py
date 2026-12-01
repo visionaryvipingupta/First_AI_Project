@@ -1,32 +1,39 @@
 import os
-from openai import OpenAI
 from dotenv import load_dotenv
-
+from openai import OpenAI
 
 load_dotenv()
-apikey = os.getenv("JINA_API_KEY")
 
-if not apikey:
-    print("API Key not found!")
-    raise SystemExit(1)
+MODEL = "jina-embeddings-v5-omni-small"
+BATCH = 32
+_client = None
 
-client = OpenAI(api_key=apikey,
-                base_url="https://api.jina.ai/v1/"
-    )
+
+def _get_client() -> OpenAI:
+    # Client pehli baar zaroorat padne par banta hai, import par nahi
+    global _client
+    if _client is None:
+        key = os.getenv("JINA_API_KEY")
+        if not key:
+            raise RuntimeError("JINA_API_KEY missing in .env")
+        _client = OpenAI(api_key=key, base_url="https://api.jina.ai/v1/")
+    return _client
+
+
+def get_embeddings(texts: list[str]) -> list[list[float]]:
+    vectors = []
+    for i in range(0, len(texts), BATCH):
+        batch = texts[i:i + BATCH]
+        resp = _get_client().embeddings.create(model=MODEL, input=batch)
+        data = sorted(resp.data, key=lambda d: d.index)  # order guarantee
+        vectors.extend(d.embedding for d in data)
+    return vectors
+
 
 def get_embedding(text: str) -> list[float]:
-    response = client.embeddings.create(
-        model="jina-embeddings-v5-omni-small",
-        input=text
-    )
-    return response.data[0].embedding
+    return get_embeddings([text])[0]
 
-# Generate an embedding
-def main():
-    userinput=input("please provide your input: ")
-    embedding = get_embedding(userinput)
-    print(f"Dimensions: {len(embedding)}")  # 1536
-    print(f"First 5 values: {embedding[:5]}")  # [0.023, -0.045, ...]
 
 if __name__ == "__main__":
-    main()
+    vecs = get_embeddings(["minimum age for salaried", "FOIR limit"])
+    print("count:", len(vecs), "dims:", len(vecs[0]))

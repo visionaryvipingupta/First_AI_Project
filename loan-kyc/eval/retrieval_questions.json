@@ -1,0 +1,152 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the minimum age required to apply for a personal loan?",
+    "expected": ["2.1"]
+  },
+  {
+    "id": "q02",
+    "question": "What is the maximum age allowed for a personal loan applicant?",
+    "expected": ["2.1"]
+  },
+  {
+    "id": "q03",
+    "question": "What is the minimum monthly salary required for a salaried applicant?",
+    "expected": ["2.2"]
+  },
+  {
+    "id": "q04",
+    "question": "What is the minimum monthly income required for a self-employed applicant?",
+    "expected": ["2.2"]
+  },
+  {
+    "id": "q05",
+    "question": "What is the minimum work experience required for salaried applicants?",
+    "expected": ["2.3"]
+  },
+  {
+    "id": "q06",
+    "question": "How many years of business experience are required for self-employed applicants?",
+    "expected": ["2.3"]
+  },
+  {
+    "id": "q07",
+    "question": "Can a self-employed individual apply for a personal loan?",
+    "expected": ["1.1"]
+  },
+  {
+    "id": "q08",
+    "question": "Can a contractual employee apply for a personal loan?",
+    "expected": []
+  },
+  {
+    "id": "q09",
+    "question": "Is a minimum credit score required to qualify for a personal loan?",
+    "expected": ["4.1", "7.1"]
+  },
+  {
+    "id": "q10",
+    "question": "Can an applicant with a low credit score get a personal loan?",
+    "expected": ["4.1", "7.1"]
+  },
+  {
+    "id": "q11",
+    "question": "What is the maximum personal loan amount available?",
+    "expected": ["3.1"]
+  },
+  {
+    "id": "q12",
+    "question": "What is the minimum personal loan amount available?",
+    "expected": ["3.1"]
+  },
+  {
+    "id": "q13",
+    "question": "What is the maximum loan tenure offered?",
+    "expected": ["3.1"]
+  },
+  {
+    "id": "q14",
+    "question": "What is the minimum loan tenure offered?",
+    "expected": ["3.1"]
+  },
+  {
+    "id": "q15",
+    "question": "Can I choose my preferred loan repayment tenure?",
+    "expected": ["3.1"]
+  },
+  {
+    "id": "q16",
+    "question": "What is the current interest rate for personal loans?",
+    "expected": ["4.1"]
+  },
+  {
+    "id": "q17",
+    "question": "Is the personal loan interest rate fixed or floating?",
+    "expected": []
+  },
+  {
+    "id": "q18",
+    "question": "How is the interest rate determined for an applicant?",
+    "expected": ["4.1"]
+  },
+  {
+    "id": "q19",
+    "question": "Does the interest rate depend on the applicant's credit score?",
+    "expected": ["4.1"]
+  },
+  {
+    "id": "q20",
+    "question": "Are there any special interest rates for existing customers?",
+    "expected": []
+  },
+  {
+    "id": "q21",
+    "question": "A government employee has only 3 months in the current job. Is the employer vintage requirement relaxed?",
+    "expected": ["2.3", "8.6"]
+  },
+  {
+    "id": "q22",
+    "question": "A government employee earns Rs 28,000 and has a FOIR of 52%. Is the FOIR acceptable?",
+    "expected": ["5.2", "8.6"]
+  },
+  {
+    "id": "q23",
+    "question": "Can an existing customer with a bureau score of 690 skip manual review?",
+    "expected": ["7.1", "8.7"]
+  },
+  {
+    "id": "q24",
+    "question": "A central government employee earns Rs 60,000 per month. What is the highest FOIR allowed for this applicant?",
+    "expected": ["5.2", "8.6"]
+  },
+  {
+    "id": "q25",
+    "question": "An existing customer repaid a previous loan with a 3-day delay and has a bureau score of 685. Does manual review still apply?",
+    "expected": ["7.1", "8.7"]
+  },
+  {
+    "id": "q26",
+    "question": "Which documents must a salaried applicant submit as income proof?",
+    "expected": ["6.2"]
+  },
+  {
+    "id": "q27",
+    "question": "Does a recent job change send an application to manual review?",
+    "expected": ["7.3"]
+  },
+  {
+    "id": "q28",
+    "question": "Who has the authority to approve a moderate deviation from policy?",
+    "expected": ["8.3"]
+  },
+  {
+    "id": "q29",
+    "question": "What processing fee is charged on a personal loan?",
+    "expected": []
+  },
+  {
+    "id": "q30",
+    "question": "Is there a penalty for prepaying the loan early?",
+    "expected": []
+  }
+]
